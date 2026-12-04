@@ -1,0 +1,21 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#080a0d" />
+  <title>SVOI WORLD</title>
+</head>
+<body>
+  <div id="app">
+    <div id="loading">
+      <div class="logo">S</div>
+      <h1>SVOI WORLD</h1>
+      <p>BUILD YOUR CITY</p>
+    </div>
+    <div id="game"></div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
